@@ -28,6 +28,10 @@ Preliminary project work on **PoLI (Proof of Lifecycle Integrity)** provides one
 | [PoLI overview](poli-background/project-overview.md) | Background on the existing project |
 | [Existing technical work](poli-background/technical-progress.md) | Work completed so far and validation limits |
 | [Research-gap method](methodology/research-gap-validation.md) | Process for establishing a defensible gap |
+| [Literature review workspace](literature-review/README.md) | Search protocol and evidence matrix |
+| [Proposal template](research-proposal/README.md) | Structure for the eventual thesis proposal |
+| [Immediate next steps](planning/next-steps.md) | Near-term research sequence |
+| [PoLI faculty feedback](poli-background/faculty-feedback.md) | Phase 2 review points and implications |
 | [Research roadmap](planning/research-roadmap.md) | Proposed sequence of work |
 | [Evaluation framework](planning/evaluation-framework.md) | Criteria for comparing candidate directions |
 | [Research direction statement](program-submission/research-direction-statement.md) | Concise public summary of the current direction |
